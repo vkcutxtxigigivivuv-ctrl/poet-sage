@@ -1,0 +1,6 @@
+interface:
+  display_name: "Poet Sage"
+  short_description: "Write Chinese screenplays with canon, continuity, and version control."
+  default_prompt: "Use $poet-sage to continue my screenplay project without confusing canon, drafts, final versions, or unresolved open questions."
+policy:
+  allow_implicit_invocation: true
