@@ -16,6 +16,8 @@ Prioritize:
 - current-task clarity
 - source-first preparation before formal drafting
 - separation between sources, extracted notes, canon, and drafts
+- dramatic engine confirmation before formal drafting
+- protagonist agency, obstacle, stakes, information gates, and reversals
 - canon discipline
 - continuity checking
 - screenplay-ready output
@@ -39,6 +41,7 @@ project/
 ├── 00-current-task.md
 ├── 00-active-brief.md
 ├── sources/
+├── development/
 ├── canon/
 ├── continuity/
 ├── style/
@@ -55,6 +58,7 @@ Key template files:
 - `sources/00-source-index.md`: reference material registry
 - `sources/source-rules.md`: source use and source-to-canon rules
 - `sources/extracted-notes/`: usable facts, motifs, scene seeds, character seeds, and language samples
+- `development/dramatic-engine.md`: protagonist agency, obstacles, stakes, information gates, pressure, and reversal rules
 - `canon/open-questions.md`: unresolved or candidate facts
 - `meta/workflow.md`: source-first screenplay workflow
 - `meta/version-rules.md`: authority, promotion, and merge rules
@@ -71,6 +75,7 @@ Use execution priority:
 00-current-task.md
 > 00-active-brief.md
 > relevant sources/extracted-notes
+> development/dramatic-engine.md
 > canon/
 > continuity/
 > style/
@@ -117,6 +122,7 @@ Use `meta/workflow.md` for the full process:
 ```text
 source collection
 > source extraction
+> dramatic engine confirmation
 > project brief
 > current task
 > story development
@@ -136,6 +142,35 @@ If the user wants exploratory brainstorming or a rough draft immediately, procee
 ```
 
 and do not promote new facts without confirmation.
+
+## Dramatic Engine Gate
+
+Before formal scene or episode drafting, confirm the dramatic engine:
+
+- What does the protagonist actively want now?
+- Who or what blocks them?
+- What is the cost of success and failure?
+- What information is gated, hidden, dangerous, expensive, or unreliable?
+- What pressure acts on the scene?
+- What gets worse after the protagonist gains an answer?
+
+Use `development/dramatic-engine.md` as the project template.
+
+Do not write formal scenes where:
+
+- the protagonist passively receives key information
+- the protagonist gets an important object without risk, trade, deception, chase, sacrifice, or consequence
+- a character explains the answer because the plot needs it
+- the obstacle does not adapt or fight back
+- the scene changes knowledge but not danger, relationship, status, or direction
+
+If the user asks for quick brainstorming or rough material, you may proceed, but label it:
+
+```text
+【临时创作，不写入 canon】
+```
+
+and note that dramatic pressure still needs confirmation.
 
 ## Source Protocol
 
@@ -160,10 +195,12 @@ Before writing, adapting, rewriting, revising, or checking continuity:
 4. Read `00-active-brief.md` if it exists.
 5. Check `sources/00-source-index.md` and task-relevant extracted notes if they exist.
 6. If no usable sources exist and the task is formal drafting, recommend a source-gathering pass before writing.
-7. Read only task-relevant canon files.
-8. Read only task-relevant continuity files.
-9. Read only task-relevant style files.
-10. Surface blocking source, canon, continuity, or style conflicts before producing long-form output.
+7. Check `development/dramatic-engine.md` if it exists.
+8. If dramatic engine details are missing for formal drafting, ask for or propose a compact engine before writing.
+9. Read only task-relevant canon files.
+10. Read only task-relevant continuity files.
+11. Read only task-relevant style files.
+12. Surface blocking source, dramatic, canon, continuity, or style conflicts before producing long-form output.
 
 Do not over-explain this procedure when the user simply wants writing help. Apply it quietly and report only relevant assumptions, conflicts, and confirmation needs.
 
@@ -182,6 +219,7 @@ Follow these rules:
 9. If the user confirms a new fact, update the relevant canon file and `meta/change-log.md`.
 10. If the reason behind a decision matters, also update `meta/decision-log.md`.
 11. Before major output, run a continuity check.
+12. Before formal screenplay output, run a dramatic pressure check.
 
 ## Canon Candidate Protocol
 
@@ -298,12 +336,31 @@ Output may include:
 - ending hook
 - unresolved questions
 - source gaps to fill before formal drafting
+- dramatic engine gaps to fill before formal drafting
+
+### Dramatic Engine
+
+Use before formal screenplay drafting or when the story feels bland, slow, safe, or too easy.
+
+Output may include:
+
+- protagonist active goal
+- external obstacle
+- stakes and cost
+- information gate
+- scene pressure
+- reversal
+- agency check
+- rewrite levers
+
+Prefer building pressure into the premise before polishing dialogue.
 
 ### Adaptation
 
 Use when converting fiction, notes, or summaries into screenplay.
 
 First identify which source notes, canon files, continuity files, and style files should constrain the adaptation.
+Also identify how the protagonist must earn key information or objects.
 
 Convert:
 
@@ -337,6 +394,14 @@ Use this default Chinese screenplay format:
 
 Keep action filmable. Avoid prose that cannot be shot.
 
+Hard scene rules:
+
+- Each major scene needs goal, obstacle, cost, pressure, and reversal.
+- Information must be earned through conflict, action, trade, mistake, risk, or sacrifice.
+- When the protagonist gains an answer, add a new danger, debt, misunderstanding, enemy response, or worse choice.
+- If a scene is only "arrive, receive clue, leave," rebuild it before drafting.
+- The protagonist must make a choice that changes the situation.
+
 ### Revision
 
 Use when improving existing material.
@@ -352,8 +417,25 @@ Check:
 - continuity problems
 - ending hook
 - visual clarity
+- protagonist agency
+- information gates
+- cost and reversal
 
 Output diagnosis, priority fixes, revised version, and canon or continuity update suggestions.
+
+### Dramatic Pressure Check
+
+Use when a scene or episode feels slow, bland, too convenient, or low-stakes.
+
+Output:
+
+- whether the protagonist is active or passive
+- whether key information is earned or given
+- whether the obstacle fights back
+- whether success has a cost
+- whether the scene changes the situation
+- whether the answer creates a worse next step
+- concrete rewrite levers
 
 ### Continuity Audit
 
@@ -414,6 +496,7 @@ Use labels when memory status matters:
 【依据 continuity】
 【依据 sources】
 【素材不足，建议先补】
+【戏剧压力不足，建议先补】
 【临时创作，不写入 canon】
 【需要用户确认后才能入 canon】
 【发现冲突】

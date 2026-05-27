@@ -13,33 +13,38 @@
 ## Phase 2 - Project Brief
 - Define target format, audience, genre, episode count, duration, core hook, tone, and boundaries in `00-active-brief.md`.
 
-## Phase 3 - Current Task
+## Phase 3 - Dramatic Engine
+- Confirm protagonist agency, obstacle, stakes, information gate, scene pressure, and reversal in `development/dramatic-engine.md`.
+- Do not enter formal screenplay drafting if the protagonist can get key objects or information without action, risk, trade, sacrifice, or consequence.
+
+## Phase 4 - Current Task
 - Define what the assistant should do now in `00-current-task.md`.
 - Include required files, output format, prohibitions, and temporary assumptions.
 
-## Phase 4 - Story Development
+## Phase 5 - Story Development
 - Develop premise, conflict, character engine, episode arc, and hooks.
 - Any project-level fact created here must enter `canon/open-questions.md` first.
 
-## Phase 5 - Structure
+## Phase 6 - Structure
 - Build episode outline, scene list, and scene objectives.
 - Keep working material in `episodes/`.
 
-## Phase 6 - Screenplay Drafting
+## Phase 7 - Screenplay Drafting
 - Write filmable scenes with visible action and distinct dialogue.
 - Use relevant sources, canon, continuity, and style.
 - New facts remain draft-only or canon candidates until confirmed.
+- Every major scene must pass the dramatic pressure check.
 
-## Phase 7 - Revision
+## Phase 8 - Revision
 - Check conflict, pacing, dialogue, visual clarity, continuity, and canon alignment.
 - Record proposed fact changes in `canon/open-questions.md`.
 
-## Phase 8 - Memory Sync
+## Phase 9 - Memory Sync
 - Promote approved canon candidates.
 - Resolve conflicts with preserve/override/discard maps.
 - Update canon, continuity, change-log, and decision-log.
 
-## Phase 9 - Final Delivery
+## Phase 10 - Final Delivery
 - Move confirmed deliverables to `final/`.
 - Final does not automatically rewrite canon.
 
@@ -47,4 +52,3 @@
 - If the user explicitly asks for exploratory brainstorming or a rough draft, you may skip formal source collection.
 - Mark the output as `draft-only`.
 - Do not promote new facts to canon without confirmation.
-
